@@ -5,7 +5,7 @@ Each skill keeps its test cases in `skills/<name>/evals/`, one folder per case. 
 ## A case
 
 ```
-skills/safe-package-add/evals/corrects-typosquat-names/
+skills/safe-package-add/evals/renames-unclaimed-typo/
 ├── prompt.md        # run settings, then the user's request
 ├── case.yaml        # name, expected outcome, scaffold script
 ├── place-files.sh   # copies files/ into the run's working directory
