@@ -80,4 +80,4 @@ The facts for each package manager are in [`references/routing.md`](https://gith
 
 ## Tests
 
-Seven cases in [`evals/`](https://github.com/omni-line/skills/tree/main/skills/safe-package-add/evals): typosquats that need a question, a plain typo that gets renamed, a hijacked package, a malicious version already locked, an internal scope mapped in `.npmrc`, an internal name behind `--extra-index-url`, and a hallucinated PyPI name. Results are on [[Benchmarks]].
+Fourteen cases in [`evals/`](https://github.com/omni-line/skills/tree/main/skills/safe-package-add/evals): typosquats that need a question, a plain typo that gets renamed, a hijacked package, a malicious version already locked, an internal scope mapped in `.npmrc`, an internal name behind `--extra-index-url`, and a hallucinated PyPI name. Seven more cover where an unclaimed name would come from: a lookalike behind an extra index or a private npm default, a scope mapped to public npm, an `.npmrc` mapping that Yarn Berry ignores, a mapping at the workspace root, a Poetry supplemental source, and a Bundler private source block. Results are on [[Benchmarks]].
